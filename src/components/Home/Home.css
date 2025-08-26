@@ -1,0 +1,24 @@
+textarea,
+input,
+button {
+  border: 1px solid transparent;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  transition: border-color 0.25s;
+}
+.home-btn {
+  height: 38px;
+  padding: 0 19px;
+  cursor: pointer;
+}
+
+input:hover {
+  border-color: #646cff;
+}
+button:hover {
+  border-color: #646cff;
+}
+
+textarea:hover {
+  border-color: #646cff;
+}
